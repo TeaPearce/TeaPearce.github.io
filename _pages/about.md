@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <!-- ## About ## -->
-__About.__ I'm a researcher with wide-ranging interest across AI and machine learning. I am based at Microsoft. I've worked with the [Game Intelligence team](https://www.microsoft.com/en-us/research/group/deep-reinforcement-learning/) (MSR Cambridge), [Machine Learning Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) (MSRA Beijing), [AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) (MSR NYC), and most recently [MAI](https://microsoft.ai/).
+__About.__ I'm a researcher with wide-ranging interest across AI and machine learning. I am based at Microsoft. I've worked with the [Game Intelligence team](https://www.microsoft.com/en-us/research/group/deep-reinforcement-learning/) (MSR Cambridge), [Machine Learning Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) (MSRA Beijing), [AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) (MSR NYC), and most recently [MAI](https://microsoft.ai/) (NYC).
 
 __Research.__
 I have deep expertise in _embodied AI_ (_imitation learning_ & _world modeling_), _scaling laws_, _generative modeling_, and _uncertainty estimation_.
@@ -64,12 +64,16 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 
 </details>
 
-## Misc Resources ##
+## Misc Resources - AI ##
 
 * [Neural scaling Laws: Fundamentals and Frontiers](youtu.be/8tKgHh83m78). A youtube talk summarizing some things I learned about (+ contributed to in) scaling law research 2024-25.
-* [A Chinese-English dictionary](https://github.com/TeaPearce/chinese-english-dictionary) based on an open source dictionary supplemented with example sentences produced by GPT5.
-* [A visualization tool](https://teapearce.github.io/character_explorer_2025.html) to help understand the updated standard Mandarin test (HSK 3.0)
-* [Chinese text simplifier](https://teapearce.github.io/chinese-simplifier/) using an in-browser LLM to rewrite text at your HSK level, with word-level HSK analysis
 * I sometimes make short videos summarising research papers I find interesting, e.g. [a robotic system that plays table tennis with RL](https://youtu.be/ktkbxWcYiF8), or [explaining how AlphaCode works](https://youtu.be/YjsoN5aJChA)  
 * I used MusicGen and other AI tools to produce [endless lofi music](https://youtu.be/zksy94xazUI?si=LNwRGXxgBjtTfdlc) -- explanation tweet [here](https://twitter.com/Tea_Pearce/status/1670541269280366599).
 * I demonstrated how classifier-free guidance for diffusion works using a [minimal repo](https://github.com/TeaPearce/Conditional_Diffusion_MNIST).
+
+
+## Misc Resources - Language Learning ##
+
+* [A Chinese-English dictionary](https://github.com/TeaPearce/chinese-english-dictionary) based on an open source dictionary supplemented with example sentences produced by GPT5.
+* [A visualization tool](https://teapearce.github.io/character_explorer_2025.html) to help understand the updated standard Mandarin test (HSK 3.0)
+* [Chinese text simplifier](https://teapearce.github.io/chinese-simplifier/) using an in-browser LLM to rewrite text at your HSK level, with word-level HSK analysis
