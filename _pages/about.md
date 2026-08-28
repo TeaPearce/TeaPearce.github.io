@@ -67,8 +67,9 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 ## Misc Resources ##
 
 * [Neural scaling Laws: Fundamentals and Frontiers](youtu.be/8tKgHh83m78). A youtube talk summarizing some things I learned about (+ contributed to in) scaling law research 2024-25.
+* [A Chinese-English dictionary](https://github.com/TeaPearce/chinese-english-dictionary) based on open source dictionary, and supplemented with example sentences produced by GPT5.
+* [A visualization tool](https://teapearce.github.io/character_explorer_2025.html) to help understand the updated standard Mandarin test (HSK 3.0)
+* [Chinese text simplifier](https://teapearce.github.io/chinese-simplifier/) using an in-browser LLM to rewrite text at your HSK level, with word-level HSK analysis
 * I sometimes make short videos summarising research papers I find interesting, e.g. [a robotic system that plays table tennis with RL](https://youtu.be/ktkbxWcYiF8), or [explaining how AlphaCode works](https://youtu.be/YjsoN5aJChA)  
 * I used MusicGen and other AI tools to produce [endless lofi music](https://youtu.be/zksy94xazUI?si=LNwRGXxgBjtTfdlc) -- explanation tweet [here](https://twitter.com/Tea_Pearce/status/1670541269280366599).
 * I demonstrated how classifier-free guidance for diffusion works using a [minimal repo](https://github.com/TeaPearce/Conditional_Diffusion_MNIST).
-* [A visualization tool](https://teapearce.github.io/character_explorer_2025.html) to help understand the updated standard Mandarin test (HSK 3.0)
-* [Chinese text simplifier](https://teapearce.github.io/chinese-simplifier/) using an in-browser LLM to rewrite text at your HSK level, with word-level HSK analysis
