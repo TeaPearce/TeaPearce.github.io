@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <!-- ## About ## -->
-__About.__ I'm a researcher with wide-ranging interest across AI and machine learning. I am based at Microsoft. I've worked with the [Game Intelligence team](https://www.microsoft.com/en-us/research/group/deep-reinforcement-learning/) (MSR Cambridge), [Machine Learning Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) (MSRA Beijing), & [AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) (MSR NYC) and MAI [https://microsoft.ai/](https://microsoft.ai/).
+__About.__ I'm a researcher with wide-ranging interest across AI and machine learning. I am based at Microsoft. I've worked with the [Game Intelligence team](https://www.microsoft.com/en-us/research/group/deep-reinforcement-learning/) (MSR Cambridge), [Machine Learning Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) (MSRA Beijing), [AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) (MSR NYC), and most recently [MAI](https://microsoft.ai/).
 
 __Research.__
 I have deep expertise in _embodied AI_ (_imitation learning_ & _world modeling_), _scaling laws_, _generative modeling_, and _uncertainty estimation_.
