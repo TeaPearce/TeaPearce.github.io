@@ -3,6 +3,7 @@ layout: archive
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+body_class: teaching-page
 ---
 
 I taught on the following courses at the University of Cambridge. 
@@ -26,4 +27,3 @@ Teaching groups of 3-5 students (Oxbridge speak: ‘supervisions’)
 <!-- ## Supervising ## -->
 <!-- Master’s Thesis -->
 <!-- *	2018-19, David Ratiney, Uncertainty in Neural Networks: Application to supply chain forecasting -->
-

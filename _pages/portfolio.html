@@ -3,6 +3,7 @@ layout: archive
 title: "Demos"
 permalink: /demos/
 author_profile: true
+body_class: demos-page
 redirect_from: 
   - /portfolio/
   - /portfolio/github_io_1_ens/
@@ -11,7 +12,8 @@ redirect_from:
 {% include base_path %}
 
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+<div class="demo-grid">
+  {% for post in site.portfolio %}
+    {% include archive-single.html type="grid" %}
+  {% endfor %}
+</div>

@@ -3,6 +3,7 @@ layout: archive
 title: "Selected Publications"
 permalink: /publications/
 author_profile: true
+body_class: publications-page
 ---
 
 This page shares some of my favorite papers, grouped into themes. See my [Google Scholar](https://scholar.google.co.uk/citations?hl=en&user=09k1kdQAAAAJ&view_op=list_works&sortby=pubdate) for an up-to-date, comprehensive list.  
@@ -106,4 +107,3 @@ __T Pearce__, M Zaki, A Brintrup, A Neely
 High-Quality Prediction Intervals for Deep Learning: A Distribution-Free, Ensembled Approach   
 __ICML 2018__  
 [Paper](https://arxiv.org/abs/1802.07167) | [Video Intro](https://crossminds.ai/video/high-quality-prediction-intervals-for-deep-learning-a-distribution-free-ensembled-approach-6064c11294c854625bdac99b/)  | [Code](https://github.com/TeaPearce/Deep_Learning_Prediction_Intervals)
-

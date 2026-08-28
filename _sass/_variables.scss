@@ -62,15 +62,15 @@ $text-color                 : $dark-gray; -- all text?
 $border-color               : $lighter-gray; -- outline of image and header
 */
 
-$body-color                 : #ffccf2;
-$background-color           : #eeeeee;
+$body-color                 : #ffffff;
+$background-color           : #ffffff;
 $code-background-color      : #fafafa;
 $code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : #1a1a1a;
-$background-color-head      : $lighter-gray;
+$text-color                 : #252932;
+$border-color               : #e3e6eb;
+$background-color-head      : #ffffff;
 
-$primary-color              : #7a8288;
+$primary-color              : #2563a8;
 $success-color              : #62c462;
 $warning-color              : #f89406;
 $danger-color               : #ee5f5b;
@@ -100,7 +100,7 @@ $xing-color                 : #006567;
 
 
 /* links 
-$link-color                 : $info-color;
+$link-color                 : #2369a8;
 $link-color-hover           : mix(#000, $link-color, 25%);
 $link-color-visited         : mix(#fff, $link-color, 25%);
 $masthead-link-color        : $primary-color;
@@ -111,7 +111,7 @@ $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 $link-color                 : $info-color;
 $link-color-hover           : mix(#000, $link-color, 25%);
 $link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $text-color;
+$masthead-link-color        : #343943;
 $masthead-link-color-hover  : mix(#000, $text-color, 25%);
 
 

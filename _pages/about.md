@@ -3,6 +3,7 @@ permalink: /
 title: ""
 excerpt: "About me"
 author_profile: true
+body_class: home-page
 redirect_from: 
   - /about/
   - /about.html
@@ -37,6 +38,10 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 - March 2025. Taking a short sabbatical of sorts. See y'all later ☀️
 - March 2025. [Neural scaling Laws: Fundamentals and Frontiers](youtu.be/8tKgHh83m78). A talk summarizing some things I've learned about (+ contributed to in) scaling law research over the past ~1 year.
 - February 2025. First Nature paper ✌️ [World and Human Action Models towards gameplay ideation ](https://www.nature.com/articles/s41586-025-08600-3) 
+
+<details class="news-archive" markdown="1">
+<summary>Older news</summary>
+
 - November 2024. New preprint -- [Scaling Laws for Pre-training Agents and World Models](https://arxiv.org/abs/2411.04434)!
 - November 2024. [Reconciling Kaplan and Chinchilla Scaling Laws](https://arxiv.org/abs/2406.12907) accepted to TMLR. 😊
 - October 2024. Two papers accepted to NeurIPS! [Diffusion for World Modeling: Visual Details Matter in Atari](https://arxiv.org/abs/2405.12399), [C-GAIL: Stabilizing Generative Adversarial Imitation with Control Theory](https://arxiv.org/abs/2402.16349).
@@ -55,6 +60,7 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 - July 2022. My [paper](https://arxiv.org/abs/2104.04258) on behavioural cloning for counter-strike won best paper at IEEE CoG.
 - May 2022. I will be joining Microsoft Research as an AI researcher.
 
+</details>
 
 ## Misc Resources ##
 
