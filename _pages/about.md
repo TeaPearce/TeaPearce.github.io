@@ -10,7 +10,7 @@ redirect_from:
 ---
 
 <!-- ## About ## -->
-__About.__ I'm a researcher with wide-ranging interest across AI and machine learning. I am based at Microsoft Research working with the [Game Intelligence team](https://www.microsoft.com/en-us/research/group/deep-reinforcement-learning/) (Cambridge), [Machine Learning Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) (Beijing), & [AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) (NYC).
+__About.__ I'm a researcher with wide-ranging interest across AI and machine learning. I am based at Microsoft. I've worked with the [Game Intelligence team](https://www.microsoft.com/en-us/research/group/deep-reinforcement-learning/) (MSR Cambridge), [Machine Learning Group](https://www.microsoft.com/en-us/research/group/machine-learning-research-group/) (MSRA Beijing), & [AI Frontiers](https://www.microsoft.com/en-us/research/lab/ai-frontiers/) (MSR NYC) and MAI [https://microsoft.ai/](https://microsoft.ai/).
 
 __Research.__
 I have deep expertise in _embodied AI_ (_imitation learning_ & _world modeling_), _scaling laws_, _generative modeling_, and _uncertainty estimation_.
@@ -21,7 +21,7 @@ __Previous.__ I completed my PhD at the [University of Cambridge](https://www.if
 <!-- My research aims to build and understand AI systems that are scalable, robust and human-like. My philosophy incorporates several elements.
 1) I adopt a probabilistic view of neural networks to help understand today's algorithms and design those of tomorrow. 2) I believe that the agent-environment framework, with sequential decisions and interactive learning, is the correct setting to be studying to make long-term progress in AI. 3) My research places equal weighting on theory and empirics. -->
 
-__Get in Touch.__ If you'd like to chat about research, collaborating together, or other opportunities, message me on Twitter. reach me via email at $x$@microsoft.com, where, $x=\text{timpearce}$. I'm more active on Twitter than here, so for up-to-date news, [follow me](https://twitter.com/Tea_Pearce).
+__Get in Touch.__ If you'd like to chat about research, collaborating together, or other opportunities, message me on Twitter. reach me via email at $x$@microsoft.com, where, $x=\text{timpearce}$. I'm more active on X / Twitter than here, so for up-to-date news, [follow me](https://x.com/Tea_Pearce).
 
 <!-- __Outreach.__ I set aside one hour each week to support underrepresented groups doing AI research (in any sense; age, finances, gender, nationality, race  etc). I'm happy to provide project advice, research talks, career chats, adhoc teaching... or anything else that is helpful. Please fill in [this contact form](https://forms.gle/AKBTwUPLxfnNmsYZ6) if you'd like to chat ☺️. -->
 
@@ -30,6 +30,8 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 
 ## News ##
 
+- August 2026. Will be joining MAI. 📈
+- July 2026. Heading to ICML! Was lucky to be involved with [Beyond pixel histories: World models with persistent 3d state](https://arxiv.org/abs/2603.03482).
 - December 2025. Thanks to Imperial College London ICARL for hosting me for [a talk](https://www.youtube.com/watch?v=KeGpkv38lV0.).
 - December 2025. Presenting [What Do Latent Action Models Actually Learn?](https://arxiv.org/abs/2506.15691)
 - July 2025. Heading to Vancouver to present our ICML paper [Scaling Laws for Pre-training Agents and World Models](https://arxiv.org/abs/2411.04434)!
@@ -37,7 +39,7 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 - June 2025. New preprint investigating Genie-style action models [What Do Latent Action Models Actually Learn?](https://arxiv.org/abs/2506.15691).
 - March 2025. Taking a short sabbatical of sorts. See y'all later ☀️
 - March 2025. [Neural scaling Laws: Fundamentals and Frontiers](youtu.be/8tKgHh83m78). A talk summarizing some things I've learned about (+ contributed to in) scaling law research over the past ~1 year.
-- February 2025. First Nature paper ✌️ [World and Human Action Models towards gameplay ideation ](https://www.nature.com/articles/s41586-025-08600-3) 
+- February 2025. Nature paper ✌️ [World and Human Action Models towards gameplay ideation ](https://www.nature.com/articles/s41586-025-08600-3)
 
 <details class="news-archive" markdown="1">
 <summary>Older news</summary>
