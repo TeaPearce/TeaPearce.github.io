@@ -16,12 +16,12 @@ __Research.__
 I have deep expertise in _embodied AI_ (_imitation learning_ & _world modeling_), _scaling laws_, _generative modeling_, and _uncertainty estimation_.
 My PhD centered around Bayesian deep learning (e.g. [ensembling](https://arxiv.org/abs/1810.05546) and [priors](https://arxiv.org/abs/1905.06076)), I then moved focus to applying ideas from generative modeling to embodied settings (e.g. [using diffusion to imitate humans](https://arxiv.org/abs/2301.10677) and [game environments](https://arxiv.org/abs/2405.12399)). My [work (and dataset)](https://arxiv.org/abs/2104.04258) on behavioral cloning for video games has been [widely shared](https://youtu.be/UvoyMGxN89Y?si=4vIkctZ3EijukYJj). I have helped understand the science of scaling in AI, such as [reconciling conflicting scaling law coefficients](https://arxiv.org/abs/2406.12907) and the role of [pre-training in embodied AI](https://arxiv.org/abs/2411.04434). 
 
-__Previous.__ I completed my PhD at the [University of Cambridge](https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/), spending time at the [Alan Turing Institute](https://www.turing.ac.uk/), and did a postdoc at [Tsinghua University](https://ml.cs.tsinghua.edu.cn/). In my previous life I qualified as a Chartered Accountant with Ernst & Young (EY), building forecasting and valuation models for clients across London finance. I've also studied 中文 to a passable level.
+__Previous.__ I completed my PhD at the [University of Cambridge](https://www.ifm.eng.cam.ac.uk/research/supply-chain-ai-lab/), spending time at the [Alan Turing Institute](https://www.turing.ac.uk/), and did a postdoc at [Tsinghua University](https://ml.cs.tsinghua.edu.cn/). In my previous life I qualified as a Chartered Accountant with Ernst & Young (EY), building forecasting and valuation models for clients across London finance. I speak 中文 to a professional level.
 
 <!-- My research aims to build and understand AI systems that are scalable, robust and human-like. My philosophy incorporates several elements.
 1) I adopt a probabilistic view of neural networks to help understand today's algorithms and design those of tomorrow. 2) I believe that the agent-environment framework, with sequential decisions and interactive learning, is the correct setting to be studying to make long-term progress in AI. 3) My research places equal weighting on theory and empirics. -->
 
-__Get in Touch.__ If you'd like to chat about research, collaborating together, or other opportunities, message me on Twitter. reach me via email at $x$@microsoft.com, where, $x=\text{timpearce}$. I'm more active on X / Twitter than here, so for up-to-date news, [follow me](https://x.com/Tea_Pearce).
+__Get in Touch.__ If you'd like to chat about research, collaborating together, or other opportunities, message me on Twitter. Reach me via email at $x$@microsoft.com, where $x=\text{timpearce}$. I'm more active on X / Twitter than here, so for up-to-date news, [follow me](https://x.com/Tea_Pearce).
 
 <!-- __Outreach.__ I set aside one hour each week to support underrepresented groups doing AI research (in any sense; age, finances, gender, nationality, race  etc). I'm happy to provide project advice, research talks, career chats, adhoc teaching... or anything else that is helpful. Please fill in [this contact form](https://forms.gle/AKBTwUPLxfnNmsYZ6) if you'd like to chat ☺️. -->
 
@@ -30,7 +30,7 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 
 ## News ##
 
-- August 2026. Will be joining MAI. 📈
+- August 2026. Moving to MAI to climb some hills. 📈
 - July 2026. Heading to ICML! Was lucky to be involved with [Beyond pixel histories: World models with persistent 3d state](https://arxiv.org/abs/2603.03482).
 - December 2025. Thanks to Imperial College London ICARL for hosting me for [a talk](https://www.youtube.com/watch?v=KeGpkv38lV0.).
 - December 2025. Presenting [What Do Latent Action Models Actually Learn?](https://arxiv.org/abs/2506.15691)
@@ -38,7 +38,7 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 - July 2025. Joining the MSR NYC office. 🗽
 - June 2025. New preprint investigating Genie-style action models [What Do Latent Action Models Actually Learn?](https://arxiv.org/abs/2506.15691).
 - March 2025. Taking a short sabbatical of sorts. See y'all later ☀️
-- March 2025. [Neural scaling Laws: Fundamentals and Frontiers](youtu.be/8tKgHh83m78). A talk summarizing some things I've learned about (+ contributed to in) scaling law research over the past ~1 year.
+- March 2025. [Neural scaling Laws: Fundamentals and Frontiers](https://youtu.be/8tKgHh83m78). A talk summarizing some things I've learned about (+ contributed to in) scaling law research over the past ~1 year.
 - February 2025. Nature paper ✌️ [World and Human Action Models towards gameplay ideation ](https://www.nature.com/articles/s41586-025-08600-3)
 
 <details class="news-archive" markdown="1">
@@ -66,7 +66,7 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 
 ## Misc Resources - AI ##
 
-* [Neural scaling Laws: Fundamentals and Frontiers](youtu.be/8tKgHh83m78). A youtube talk summarizing some things I learned about (+ contributed to in) scaling law research 2024-25.
+* [Neural scaling Laws: Fundamentals and Frontiers](https://youtu.be/8tKgHh83m78). A youtube talk summarizing some things I learned about (+ contributed to in) scaling law research 2024-25.
 * I sometimes make short videos summarising research papers I find interesting, e.g. [a robotic system that plays table tennis with RL](https://youtu.be/ktkbxWcYiF8), or [explaining how AlphaCode works](https://youtu.be/YjsoN5aJChA)  
 * I used MusicGen and other AI tools to produce [endless lofi music](https://youtu.be/zksy94xazUI?si=LNwRGXxgBjtTfdlc) -- explanation tweet [here](https://twitter.com/Tea_Pearce/status/1670541269280366599).
 * I demonstrated how classifier-free guidance for diffusion works using a [minimal repo](https://github.com/TeaPearce/Conditional_Diffusion_MNIST).

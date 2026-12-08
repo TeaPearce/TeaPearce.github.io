@@ -15,7 +15,7 @@ This page shares some of my favorite papers, grouped into themes. See my [Google
 
 World and Human Action Models towards gameplay ideation  
 A Kanervisto, ..., __T Pearce__, ..., K Hofmann  
-__Nature 2024__   
+__Nature 2025__   
 [Paper](https://www.nature.com/articles/s41586-025-08600-3)  
 
 Diffusion for World Modeling: Visual Details Matter in Atari  
@@ -32,6 +32,11 @@ Mineworld: A Real-Time and Open-Source Interactive World Model on Minecraft
 J Guo, Y Ye, T He, H Wu, Y Jiang, __T Pearce__, J Bian  
 __ArXiv 2025__  
 [Paper](https://arxiv.org/abs/2504.08388)  
+
+Next-Latent Prediction Transformers Learn Compact World Models  
+J Teoh, M Tomar, K Ahn, ES Hu, __T Pearce__, P Sharma, A Krishnamurthy, R Islam, A Lamb, J Langford  
+__NeurIPS 2026__  
+[Paper](https://arxiv.org/abs/2511.05963)  
 
 ## Imitation Learning ##
 
