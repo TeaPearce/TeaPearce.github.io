@@ -4954,6 +4954,91 @@ function transit(name) {
   rect(-76, -58, 152, 5, milk)
 }
 
+const walletEvents = (() => {
+  const key = 'waimai-hero.wallet-events.1'
+  const thresholds = [100, 200, 500, 750, 1000]
+  const paths = ['waimai-started', ...thresholds.map((n) => `waimai-reached-${n}`)]
+  const state = {}
+  let active = false
+  let retry
+  let delay = 100
+
+  function flush() {
+    try {
+      const stored = JSON.parse(localStorage.getItem(key))
+      for (const path of paths) {
+        if (stored?.[path] === 'sent' || (!state[path] && stored?.[path] === 'queued'))
+          state[path] = stored[path]
+      }
+    } catch {}
+
+    for (const path of paths) {
+      if (state[path] !== 'queued') continue
+      try {
+        if (typeof window.goatcounter?.count !== 'function') {
+          if (!retry && delay <= 6400) {
+            retry = setTimeout(() => {
+              retry = null
+              schedule()
+            }, delay)
+            delay *= 2
+          }
+          break
+        }
+        window.goatcounter.count({ path, event: true })
+        state[path] = 'sent'
+      } catch {
+        break
+      }
+    }
+    try {
+      localStorage.setItem(key, JSON.stringify(state))
+    } catch {}
+  }
+
+  function schedule() {
+    if (!active) return
+    // Serialize the read/count/write across tabs where Web Locks are available.
+    try {
+      if (navigator.locks) {
+        navigator.locks.request(key, flush).catch(flush)
+        return
+      }
+    } catch {}
+    flush()
+  }
+
+  document.querySelector('script[data-goatcounter]')?.addEventListener('load', schedule)
+  window.addEventListener('goatcounterloaded', schedule)
+
+  function check() {
+    if (!active || developerMode || rideBackup) return
+    // Capture crossings now, even if the tracker loads after the money is spent.
+    state[paths[0]] ??= 'queued'
+    thresholds.forEach((amount, i) => {
+      if (money >= amount) state[paths[i + 1]] ??= 'queued'
+    })
+    schedule()
+  }
+
+  return {
+    start() {
+      if (active || developerMode || rideBackup) return
+      active = true
+      check()
+    },
+    pause() {
+      active = false
+    },
+    check,
+  }
+})()
+
+function setWallet(balance) {
+  money = balance
+  walletEvents.check()
+}
+
 const homeDoor = blocks.find((b) => b.name === '家')
 const startX = () => homeDoor.x
 const player = { x: startX(), y: homeDoor.y + 30, dir: 0 },
@@ -5154,6 +5239,12 @@ $('settings').onclick = settings
 document.addEventListener(
   'click',
   (e) => {
+    if (
+      e.target.closest('dialog.conversation button') ||
+      (!dialog.open &&
+        e.target.closest('#play, #map, #area, #dash, #neighbor, #invite, #intro, #goal'))
+    )
+      walletEvents.start()
     if (e.target.closest('button')) chime('click')
     const word = e.target.closest('[data-word]')?.dataset.word
     if (word) listenWord(word, e.target.closest('.foodCard'))
@@ -5172,8 +5263,10 @@ window.onkeydown = (e) => {
     return
   }
   if ($('developer').open) return
+  if (!dialog.open && ['g', 'm', 'h'].includes(key)) walletEvents.start()
   if (e.code === 'Space' || key === ' ' || key === 'r') {
     e.preventDefault()
+    if (!dialog.open || dialog.classList.contains('conversation')) walletEvents.start()
     if (dialog.open && dialog.classList.contains('finale')) return
     if (!e.repeat && (!dialog.open || !dialog.classList.contains('levels')))
       speak(dialog.open && dialog.replay ? dialog.replay : message())
@@ -5190,6 +5283,7 @@ window.onkeydown = (e) => {
   )
   if (moveKey !== -1) {
     e.preventDefault()
+    walletEvents.start()
     keys.add(key)
     if (!e.repeat && lessons[inside?.activity]) exerciseStep(inside, moveKey % 4)
     if (!heard) speak()
@@ -5221,6 +5315,7 @@ window.onkeyup = (e) => keys.delete(e.key.toLowerCase())
 window.onblur = stop
 screen.onpointerdown = (e) => {
   if (drag) return
+  walletEvents.start()
   if (!heard) speak()
   screen.setPointerCapture(e.pointerId)
   drag = e
@@ -6215,7 +6310,7 @@ function move(dt) {
         if (bikeHit) {
           hit.down = time + 1.6
           const cost = Math.min(2, money)
-          money -= cost
+          setWallet(money - cost)
           update()
           toast(
             (subtitles ? caption(['bike']) : T('小心自行车', 'Watch for bikes')) +
@@ -6797,6 +6892,7 @@ function levels(first = false) {
         translateSpeech = i === 0
         update()
         if (!first) return settings()
+        walletEvents.start()
         conversation(['morning', 'start', 'promise', 'bye'], () => {
           opening = false
           storySeen = true
@@ -7445,7 +7541,7 @@ function finish() {
     )
     records.messages.splice(index, 1)
   }
-  money += earned + tip
+  setWallet(money + earned + tip)
   const milestone = noticeGoal()
   options = []
   rushLeft = 0
@@ -7494,6 +7590,7 @@ function finish() {
     })
 }
 function reset(showLevels = true) {
+  walletEvents.pause()
   happyUntil = bumpUntil = 0
   audio.pause()
   playback++
@@ -7534,7 +7631,7 @@ function swap() {
       `${T('换电', 'Swap')} · ¥${price}`,
       () =>
         spendChoice(price, () => {
-          money -= price
+          setWallet(money - price)
           battery = 100
           chargePending = false
           distanceUsed = 0
@@ -7590,6 +7687,7 @@ function handoff() {
 }
 function interact() {
   if (dialog.open) return
+  walletEvents.start()
   if (inside) {
     roomUse()
     return
@@ -8257,7 +8355,7 @@ function investigate() {
   const [thanks, retry] =
     speakers[favorId()] === speakers.foundIt ? ['foundIt', 'lookAgain'] : [49, 50]
   if (object.color === favor().colors[0]) {
-    money += 8
+    setWallet(money + 8)
     const milestone = noticeGoal()
     found = true
     const returning = favor().type === 'cat' && records.catFound
@@ -9459,7 +9557,7 @@ function giftShop(name) {
         spendChoice(price, () => {
           if (rose) flowers = true
           else medicine = true
-          money -= price
+          setWallet(money - price)
           dialog.close()
           update()
           if (!rose && stage === 'rest') speak()
@@ -9633,7 +9731,7 @@ async function overnight(cost, charge = false) {
   const night = $('night')
   night.hidden = false
   await night.animate({ opacity: [0, 1] }, { duration: 900, easing: 'ease-in' }).finished
-  money = Math.max(0, money - cost)
+  setWallet(Math.max(0, money - cost))
   delete records.paymentPending
   if (charge) {
     battery = 100
@@ -9885,7 +9983,7 @@ function transferOffer() {
 }
 function ending() {
   if (records.paid || money < goal) return
-  money -= goal
+  setWallet(money - goal)
   records.paid = records.visitDad = true
   records.paymentPending = true
   dialog.close()
@@ -10042,7 +10140,7 @@ function fortuneOffer() {
   const canPay = money >= price
   const draw = () => {
     const id = pick(fortunes.filter((key) => key !== records.fortune))[0]
-    money -= price
+    setWallet(money - price)
     records.fortune = id
     inside.speech = [id]
     update()
@@ -12306,7 +12404,7 @@ function mallSpots(r, add, addNpc) {
           const button = choice(
             label,
             () => {
-              if (canTreat && $('treat').checked) money -= 8
+              if (canTreat && $('treat').checked) setWallet(money - 8)
               records.flavor = flavor
               records.iceStep = 2
               r.hint = T('一起走到出口 ↓', 'Walk to the exit together ↓')
@@ -12753,6 +12851,7 @@ function restoreRun(imported) {
       return
     }
     if (!validSave(s)) return
+    walletEvents.pause()
     const j = jobAt(s.job, scheduleFor(s))
     inside = null
     helping = false
