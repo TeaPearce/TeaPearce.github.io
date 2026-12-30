@@ -78,3 +78,5 @@ __Get in Touch.__ If you'd like to chat about research, collaborating together, 
 * [A visualization tool](https://teapearce.github.io/character_explorer_2025.html) to help understand the updated standard Mandarin test (HSK 3.0)
 * [Chinese text simplifier](https://teapearce.github.io/chinese-simplifier/) using an in-browser LLM to rewrite text at your HSK level, with word-level HSK analysis
 * [Waimai Hero](https://teapearce.github.io/ymi-explorer-v1/), a Chinese listening game where you make food deliveries.
+
+<script data-goatcounter="https://teapea.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
